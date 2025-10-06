@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multiline Strings</title>
+</head>
+<body>
+    <h1>Create Multiline Strings</h1>
+    <button onclick="showMultilineString()">Show Multiline String</button>
+    <p id="result"></p>
+    <script>
+        function showMultilineString() {
+            let multilineString = `This is line one.
+This is line two.
+This is line three.`;
+            document.getElementById('result').innerText = multilineString;
+        }
+    </script>
+</body>
+</html>

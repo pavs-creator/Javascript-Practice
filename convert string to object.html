@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Convert Object to String</title>
+</head>
+<body>
+  <h2>Convert JavaScript Object to String</h2>
+
+  <label>Enter an object (JSON format):</label><br>
+  <input type="text" id="objectInput" size="50" value='{"name":"Pavani","age":22,"course":"CSE"}'><br><br>
+
+  <button onclick="convertToString()">Convert</button>
+
+  <p><strong>Result:</strong></p>
+  <p id="output"></p>
+
+  <script>
+    function convertToString() {
+      const input = document.getElementById("objectInput").value;
+
+      try {
+        const obj = JSON.parse(input); // Convert string to object
+        const str = JSON.stringify(obj); // Convert object back to string
+        document.getElementById("output").textContent = str;
+      } catch {
+        document.getElementById("output").textContent = "Invalid object format. Please check your input.";
+      }
+    }
+  </script>
+</body>
+</html>

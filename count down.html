@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Countdown Timer</title>
+</head>
+<body>
+    <h1>Countdown Timer</h1>
+    <label>Enter Seconds:</label>
+    <input type="number" id="seconds"><br><br>
+    <button onclick="startCountdown()">Start Countdown</button>
+    <p id="result"></p>
+    <script>
+        function startCountdown() {
+            let time = parseInt(document.getElementById('seconds').value);
+            let interval = setInterval(function() {
+                if (time > 0) {
+                    document.getElementById('result').innerText = `Time remaining: ${time} seconds`;
+                    time--;
+                } else {
+                    clearInterval(interval);
+                    document.getElementById('result').innerText = "Time's up!";
+                }
+            }, 1000);
+        }
+    </script>
+</body>
+</html>

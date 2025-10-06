@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Factorial Using Recursion</title>
+</head>
+<body>
+  <h2>Find Factorial of a Number (Recursion)</h2>
+  
+  <label for="number">Enter a number:</label>
+  <input type="number" id="number" min="0">
+  <button onclick="calculateFactorial()">Calculate</button>
+  
+  <p id="result"></p>
+
+  <script>
+    function factorial(n) {
+      if (n === 0 || n === 1) {
+        return 1;
+      } else {
+        return n * factorial(n - 1);
+      }
+    }
+
+    function calculateFactorial() {
+      const num = parseInt(document.getElementById("number").value);
+      if (isNaN(num) || num < 0) {
+        document.getElementById("result").textContent = "Please enter a non-negative number.";
+        return;
+      }
+
+      const result = factorial(num);
+      document.getElementById("result").textContent = `The factorial of ${num} is ${result}.`;
+    }
+  </script>
+</body>
+</html>

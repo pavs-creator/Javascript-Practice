@@ -1,0 +1,57 @@
+--global(personal informAtion)
+"pavs-creator"
+git help <command>
+Alias name:
+notepad++ .bash_profile
+alias npp="notepad++.exe -multiInst -nosession"
+for clonong the project 
+if we want to change the directory (cd F:)
+to create project(mkdir projects)
+to change directory(cd projects/)
+to clone project(git clone (link of project))
+to see list (ls)
+we want to that repository (cd suresh-techs(project repository name))
+.git(this is unique file)
+after changing the completed task next we have to push that into git 
+current it will be in working directory we have to add to the staging area(git add home.html)
+git status(to check )
+git commit -m "fixed two tasks"#in line commit
+present it will be in local repositiry next we have to push 
+git push origin master (it will pushed to master branch)
+to come back cd ..
+ls -al (to see .git also)
+#this is the way to push changed project 
+mana yokka project ekkado oka daggara vuntundi ah project ni manam tecchukuntam mana local system lo tecchukovadanni manam git cloning ani antam 
+CLONING:
+git clone project url
+ls (to see the list of file in the project)
+to go the project cd sample-project/(after typing sa if we click tab it will take all the name)
+if we give our own name to repository git clone<git-repo-url><pre-name>
+to remove project (rm -rf sample-project/)
+git clone <url> file name(my-project) 
+initializing git in existing repository
+git init
+git add
+git commit
+git remote add <short-name><repo-url>
+git push origin master
+STATUS LIFE CYCLE:
+tracked and untracked(what file where git know that files id tracked where which files git dont know that file untracked files)(to check status git status)
+IGNORING FILES:
+.gitignore
+vi .gitignore
+DIFF :
+status vs diff
+COMMIT:
+git .add(it will add all files)
+after comitting see the git status(command:git status)
+git commit -v(to see all changes)
+git commit -m "commit message"
+LOG:
+git log(history )
+git log -p(commit with what changes it has done also it was shown)
+git log --pretty=oneline
+                 short
+    "         "   full
+BRANCHING:
+

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Remove Whitespaces</title>
+</head>
+<body>
+    <h1>Remove All Whitespaces</h1>
+    <label>Enter Text:</label>
+    <input type="text" id="text"><br><br>
+    <button onclick="removeWhitespaces()">Remove Whitespaces</button>
+    <p id="result"></p>
+    <script>
+        function removeWhitespaces() {
+            let text = document.getElementById('text').value;
+            let result = text.replace(/\s+/g, '');
+            document.getElementById('result').innerText = "Result: " + result;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Character Occurrence Counter</title>
+</head>
+<body>
+  <h2>Count Character Occurrences in a String</h2>
+
+  <label for="inputString">Enter a string:</label><br>
+  <input type="text" id="inputString" placeholder="Type your string here"><br><br>
+
+  <label for="inputChar">Enter a character to count:</label><br>
+  <input type="text" id="inputChar" maxlength="1" placeholder="Single character"><br><br>
+
+  <button onclick="countOccurrences()">Count</button>
+
+  <p id="result"></p>
+
+  <script>
+    function countOccurrences() {
+      const str = document.getElementById("inputString").value;
+      const char = document.getElementById("inputChar").value;
+
+      if (char.length !== 1) {
+        document.getElementById("result").textContent = "Please enter exactly one character.";
+        return;
+      }
+
+      let count = 0;
+      for (let i = 0; i < str.length; i++) {
+        if (str[i] === char) {
+          count++;
+        }
+      }
+
+      document.getElementById("result").textContent = 
+        `The character '${char}' appears ${count} time(s) in "${str}".`;
+    }
+  </script>
+</body>
+</html>

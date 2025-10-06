@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Display Date and Time</title>
+</head>
+<body>
+    <h1>Display Current Date and Time</h1>
+    <button onclick="showDateTime()">Show Date and Time</button>
+    <p id="result"></p>
+    <script>
+        function showDateTime() {
+            let currentDateTime = new Date();
+            document.getElementById('result').innerText = "Current Date and Time: " + currentDateTime;
+        }
+    </script>
+</body>
+</html>
